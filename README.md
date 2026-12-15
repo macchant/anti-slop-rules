@@ -34,6 +34,16 @@ Copy `skills/awwwards-anti-slop/` into your global or project skills folder:
 ### Option 3 — DOM Geometry Check
 Import `auditDomGeometry` from [scripts/dom-geometry-check.mjs](scripts/dom-geometry-check.mjs) inside Playwright or run it in browser DevTools across `375px`, `1200px`, and `1440px`.
 
+## Anti-Slop Pro (optional)
+
+Everything in this repository stays free under the [MIT license](LICENSE). For a before-and-after report, [Anti-Slop Pro on Agensi](https://www.agensi.io/skills/anti-slop-pro-mobile-ui-audit-and-comparison) is a separate, paid skill.
+
+Give your coding agent two trusted local HTML exports. Pro compares them at seven widths from 320px to 1440px and produces an HTML report with side-by-side screenshots, JSON measurements, and a list of new and resolved findings.
+
+In the coffee shop demo, horizontal overflow at 375px dropped from **121px to 0px**. The audit also caught a broken order link that looked identical in both desktop screenshots.
+
+Full reports require Node.js 22+, Playwright, and Chromium. The browser runs offline, so include local copies of the assets you want to test.
+
 ## Credits & References
 - **RiffDeck** & **Prompt Architect v3.0** — real-world offline PWA, dual-theme contrast, and mobile ergonomics learnings.
 - **Awwwards Anti-Slop Architect** & **UI/UX Geometry Rules** — 5-pillar framework, 90/8/2 color ratio, and Playwright DOM geometry checks.
